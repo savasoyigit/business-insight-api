@@ -63,3 +63,7 @@ DS_SECRET_TEST_DB=app ./mvnw verify   # needs a PostgreSQL database named busine
 
 CI runs the tests against PostgreSQL and builds the frontend on every push and pull request. Pushes to `master` that
 touch `frontend/` redeploy the live demo to GitHub Pages.
+
+## License
+
+[MIT](LICENSE)
